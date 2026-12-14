@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dental Service F.lli Marti | Studio dentistico ad Alezio (LE)</title>
+  <meta name="description" content="Studio dentistico Dental Service F.lli Marti ad Alezio (LE): igiene orale, conservativa, implantologia, ortodonzia, protesi ed estetica dentale. Prenota su WhatsApp o al 388 064 1734.">
+  <!-- Anteprima grafica: non indicizzare finché lo studio non approva e pubblica sul proprio dominio -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0A3D91">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230A3D91'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='20' cy='7' r='1.6'/%3E%3Ccircle cx='29.2' cy='10.8' r='2'/%3E%3Ccircle cx='33' cy='20' r='2.4'/%3E%3Ccircle cx='29.2' cy='29.2' r='2.8'/%3E%3Ccircle cx='20' cy='33' r='3.2'/%3E%3Ccircle cx='10.8' cy='29.2' r='3.6'/%3E%3Ccircle cx='7' cy='20' r='4'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preload" href="fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Dental Service F.lli Marti",
+    "telephone": "+393880641734",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Solferino, 1",
+      "postalCode": "73011",
+      "addressLocality": "Alezio",
+      "addressRegion": "LE",
+      "addressCountry": "IT"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "12:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "17:00", "closes": "20:00" }
+    ]
+  }
+  </script>
+
+  <style>
+    @font-face { font-family: "Jakarta"; src: url("fonts/jakarta-latin.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("fonts/inter-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+    :root {
+      --navy: #0A3D91;
+      --navy-dark: #072B68;
+      --navy-ink: #0B1F44;
+      --sky: #EDF4FC;
+      --sky-2: #DCE9F9;
+      --white: #FFFFFF;
+      --text: #1D2B45;
+      --muted: #5A6A85;
+      --line: #D9E4F2;
+      --wa: #1FA855;
+      --star: #F5B301;
+      --radius: 18px;
+      --shadow-sm: 0 1px 2px rgba(10, 61, 145, .06), 0 2px 8px rgba(10, 61, 145, .06);
+      --shadow: 0 10px 30px -12px rgba(10, 61, 145, .25);
+      --max: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--white); line-height: 1.6; font-size: 16px; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Jakarta", "Inter", system-ui, sans-serif; color: var(--navy-ink); line-height: 1.15; margin: 0; letter-spacing: -.02em; }
+    p { margin: 0; }
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    .icon { width: 1.25em; height: 1.25em; flex: none; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+    :focus-visible { outline: 3px solid #5B9BF0; outline-offset: 3px; border-radius: 6px; }
+
+    /* ---------- Bottoni ---------- */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55em; font-weight: 600; font-size: 1rem; padding: .9em 1.4em; border-radius: 999px; border: 2px solid transparent; cursor: pointer; transition: transform .15s ease, box-shadow .2s ease, background .2s ease, color .2s ease; white-space: nowrap; font-family: inherit; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--navy); color: var(--white); box-shadow: 0 8px 20px -8px rgba(10,61,145,.6); }
+    .btn-primary:hover { background: var(--navy-dark); }
+    .btn-wa { background: var(--wa); color: var(--white); box-shadow: 0 8px 20px -8px rgba(31,168,85,.6); }
+    .btn-wa:hover { background: #18914A; }
+    .btn-outline { background: var(--white); color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--sky); }
+    .btn-sm { padding: .65em 1.1em; font-size: .95rem; }
+
+    /* ---------- Header ---------- */
+    .header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: saturate(180%) blur(12px); -webkit-backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s; }
+    .header.scrolled { border-color: var(--line); box-shadow: var(--shadow-sm); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark { width: 46px; height: 46px; flex: none; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
+    .brand-name { font-family: "Jakarta", sans-serif; font-weight: 800; color: var(--navy); font-size: 1.08rem; letter-spacing: -.01em; white-space: nowrap; }
+    .brand-sub { font-size: .68rem; font-weight: 600; letter-spacing: .28em; color: var(--muted); margin-top: 4px; }
+    .nav { display: flex; align-items: center; gap: 28px; }
+    .nav a.link { font-weight: 500; color: var(--text); font-size: .96rem; position: relative; padding: 6px 0; }
+    .nav a.link::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--navy); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
+    .nav a.link:hover { color: var(--navy); }
+    .nav a.link:hover::after { transform: scaleX(1); }
+    .menu-toggle { display: none; background: none; border: 0; padding: 8px; margin-right: -8px; color: var(--navy); cursor: pointer; }
+    .menu-toggle .icon { width: 28px; height: 28px; }
+
+    @media (max-width: 960px) {
+      .menu-toggle { display: inline-flex; }
+      .nav { position: fixed; inset: 76px 0 auto 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--white); padding: 8px 20px 24px; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); transform: translateY(-8px); opacity: 0; visibility: hidden; transition: all .2s ease; }
+      .nav.open { transform: none; opacity: 1; visibility: visible; }
+      .nav a.link { padding: 14px 4px; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
+      .nav a.link::after { display: none; }
+      .nav .btn { margin-top: 16px; }
+    }
+    @media (max-width: 380px) {
+      .brand-name { font-size: .95rem; }
+      .brand-mark { width: 40px; height: 40px; }
+      .brand-sub { letter-spacing: .2em; }
+    }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; background: linear-gradient(180deg, var(--sky) 0%, var(--white) 100%); overflow: hidden; }
+    .hero::before { content: ""; position: absolute; width: 640px; height: 640px; right: -220px; top: -260px; border-radius: 50%; background: radial-gradient(circle, rgba(10,61,145,.10), transparent 65%); pointer-events: none; }
+    .hero-inner { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; padding: 72px 20px 88px; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; background: var(--white); border: 1px solid var(--line); box-shadow: var(--shadow-sm); padding: 8px 16px; border-radius: 999px; font-size: .9rem; font-weight: 600; color: var(--navy-ink); }
+    .badge .stars { color: var(--star); letter-spacing: 1px; }
+    .hero h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); margin: 22px 0 18px; font-weight: 800; }
+    .hero h1 .accent { color: var(--navy); }
+    .hero .lead { font-size: clamp(1.05rem, 1.5vw, 1.2rem); color: var(--muted); max-width: 36em; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+    .hero-points { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; padding: 0; list-style: none; color: var(--navy-ink); font-weight: 500; font-size: .95rem; }
+    .hero-points li { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-points .icon { color: var(--navy); width: 20px; height: 20px; }
+
+    .hero-media { position: relative; }
+    .photo { position: relative; border-radius: 28px; overflow: hidden; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='%23fff' fill-opacity='.22'%3E%3Ccircle cx='24' cy='8.5' r='1.7'/%3E%3Ccircle cx='34.96' cy='13.04' r='2.15'/%3E%3Ccircle cx='39.5' cy='24' r='2.6'/%3E%3Ccircle cx='34.96' cy='34.96' r='3.05'/%3E%3Ccircle cx='24' cy='39.5' r='3.5'/%3E%3Ccircle cx='13.04' cy='34.96' r='3.95'/%3E%3Ccircle cx='8.5' cy='24' r='4.4'/%3E%3C/g%3E%3C/svg%3E") center / 38% no-repeat, linear-gradient(135deg, var(--navy) 0%, #3E78D1 100%); box-shadow: var(--shadow); }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-media .photo { aspect-ratio: 4 / 4.4; }
+    .float-card { position: absolute; background: var(--white); border-radius: 16px; box-shadow: 0 18px 40px -14px rgba(11,31,68,.35); padding: 14px 18px; display: flex; align-items: center; gap: 12px; font-size: .92rem; }
+    .float-card strong { display: block; color: var(--navy-ink); font-family: "Jakarta", sans-serif; font-size: 1rem; }
+    .float-card span { color: var(--muted); font-size: .85rem; }
+    .float-card .ico-wrap { width: 42px; height: 42px; border-radius: 12px; background: var(--sky); color: var(--navy); display: grid; place-items: center; flex: none; }
+    .float-card.one { left: -28px; bottom: 44px; }
+    .float-card.two { right: -18px; top: 36px; }
+
+    @media (max-width: 960px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 44px; padding: 44px 20px 64px; }
+      .hero-media { max-width: 520px; width: 100%; margin: 0 auto; }
+      .hero-media .photo { aspect-ratio: 4 / 3.3; }
+      .float-card.one { left: 12px; bottom: -22px; }
+      .float-card.two { right: 12px; top: -18px; }
+    }
+    @media (max-width: 520px) {
+      .hero-cta .btn { width: 100%; }
+      .badge { font-size: .82rem; padding: 7px 13px; }
+      .float-card { padding: 10px 12px; }
+      .float-card .ico-wrap { width: 36px; height: 36px; }
+    }
+
+    /* ---------- Sezioni ---------- */
+    section { position: relative; }
+    .section { padding: 96px 0; }
+    .section-alt { background: var(--sky); }
+    .section-head { max-width: 680px; margin: 0 auto 52px; text-align: center; }
+    .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--navy); background: var(--sky); padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
+    .section-alt .eyebrow { background: var(--white); }
+    .section-head h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; }
+    .section-head p { color: var(--muted); margin-top: 14px; font-size: 1.07rem; }
+    @media (max-width: 640px) { .section { padding: 68px 0; } .section-head { margin-bottom: 36px; } }
+
+    /* ---------- Servizi ---------- */
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .service { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 26px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s; }
+    .service:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: transparent; }
+    .service .ico-wrap { width: 56px; height: 56px; border-radius: 16px; background: var(--sky); color: var(--navy); display: grid; place-items: center; margin-bottom: 20px; transition: background .2s, color .2s; }
+    .service:hover .ico-wrap { background: var(--navy); color: var(--white); }
+    .service .ico-wrap .icon { width: 28px; height: 28px; }
+    .service h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; }
+    .service p { color: var(--muted); font-size: .97rem; }
+    @media (max-width: 960px) { .services { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .services { grid-template-columns: 1fr; gap: 16px; } .service { padding: 24px 22px; } }
+
+    /* ---------- Lo Studio ---------- */
+    .studio { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .studio-photos { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; }
+    .studio-photos .photo:first-child { grid-row: span 2; aspect-ratio: 3 / 4.2; }
+    .studio-photos .photo:not(:first-child) { aspect-ratio: 1 / 1; }
+    .studio h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; margin-bottom: 18px; }
+    .studio .text p { color: var(--muted); font-size: 1.05rem; margin-bottom: 16px; }
+    .features { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 14px; }
+    .features li { display: flex; gap: 14px; align-items: flex-start; }
+    .features .ico-wrap { width: 40px; height: 40px; border-radius: 12px; background: var(--white); color: var(--navy); display: grid; place-items: center; flex: none; box-shadow: var(--shadow-sm); }
+    .features strong { display: block; color: var(--navy-ink); }
+    .features span { color: var(--muted); font-size: .95rem; }
+    @media (max-width: 960px) { .studio { grid-template-columns: 1fr; gap: 40px; } .studio-photos { max-width: 560px; } }
+
+    /* ---------- Recensioni ---------- */
+    .rating-summary { display: inline-flex; align-items: center; gap: 14px; margin-top: 20px; background: var(--sky); padding: 10px 20px; border-radius: 999px; }
+    .rating-summary .score { font-family: "Jakarta", sans-serif; font-weight: 800; font-size: 1.5rem; color: var(--navy-ink); }
+    .rating-summary .stars-row { display: inline-flex; gap: 2px; color: var(--star); }
+    .rating-summary .stars-row .icon { width: 18px; height: 18px; fill: currentColor; }
+    .rating-summary small { color: var(--muted); font-size: .9rem; }
+    .reviews { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 960px; margin: 0 auto; }
+    .review { position: relative; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px 30px 28px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; }
+    .review .quote-ico { position: absolute; top: 24px; right: 26px; color: var(--sky-2); width: 44px; height: 44px; }
+    .review .stars-row { display: flex; gap: 3px; color: var(--star); margin-bottom: 16px; }
+    .review .stars-row .icon { width: 20px; height: 20px; fill: currentColor; }
+    .review blockquote { margin: 0 0 24px; font-size: 1.1rem; color: var(--navy-ink); line-height: 1.6; flex: 1; }
+    .review .author { display: flex; align-items: center; gap: 12px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--navy); color: var(--white); display: grid; place-items: center; font-weight: 700; font-family: "Jakarta", sans-serif; }
+    .review .author strong { display: block; color: var(--navy-ink); }
+    .review .author span { font-size: .87rem; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+    .g-dot { width: 14px; height: 14px; }
+    @media (max-width: 760px) { .reviews { grid-template-columns: 1fr; } .review { padding: 26px 22px 22px; } }
+
+    /* ---------- Contatti ---------- */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch; }
+    .card { background: var(--white); border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow-sm); padding: 30px; }
+    .card h3 { font-size: 1.25rem; font-weight: 700; display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+    .card h3 .icon { color: var(--navy); }
+    .info-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 14px; }
+    .info-list li { display: flex; gap: 14px; align-items: flex-start; }
+    .info-list .ico-wrap { width: 42px; height: 42px; border-radius: 12px; background: var(--sky); color: var(--navy); display: grid; place-items: center; flex: none; }
+    .info-list small { display: block; color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
+    .info-list a, .info-list address { font-style: normal; font-weight: 600; color: var(--navy-ink); font-size: 1.02rem; }
+    .info-list a:hover { color: var(--navy); text-decoration: underline; }
+    .map { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 10; background: var(--sky); }
+    .map iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .map-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
+    .hours { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
+    .hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .hours th { font-weight: 600; color: var(--navy-ink); }
+    .hours td { text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
+    .hours td .slot { display: block; }
+    .hours tr.closed td { color: #B42318; font-weight: 600; }
+    .status { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; margin-bottom: 8px; }
+    .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+    .status.open { background: #E7F7EE; color: #127A3E; }
+    .status.closed { background: #FDECEC; color: #B42318; }
+    .status[hidden] { display: none; }
+
+    .booking { margin-top: 28px; }
+    .form { display: grid; gap: 14px; }
+    .field label { display: block; font-size: .9rem; font-weight: 600; color: var(--navy-ink); margin-bottom: 6px; }
+    .field input, .field select { width: 100%; font: inherit; font-size: 16px; padding: 13px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--white); color: var(--text); transition: border-color .15s, box-shadow .15s; appearance: none; -webkit-appearance: none; }
+    .field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%230A3D91' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; padding-right: 40px; }
+    .field input:focus, .field select:focus { outline: none; border-color: var(--navy); box-shadow: 0 0 0 4px rgba(10,61,145,.12); }
+    .field input:user-invalid, .field select:user-invalid { border-color: #D92D20; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form .btn { width: 100%; margin-top: 6px; }
+    .form-note { font-size: .85rem; color: var(--muted); display: flex; gap: 8px; align-items: flex-start; }
+    .form-note .icon { width: 16px; height: 16px; margin-top: 3px; color: var(--navy); }
+    @media (max-width: 960px) { .contact-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 520px) { .card { padding: 22px 18px; } .form-row { grid-template-columns: 1fr; } .map-actions .btn { width: 100%; } }
+
+    /* ---------- CTA band ---------- */
+    .cta-band { background: var(--navy); color: var(--white); border-radius: 28px; padding: 48px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; position: relative; overflow: hidden; }
+    .cta-band::after { content: ""; position: absolute; right: -80px; bottom: -120px; width: 320px; height: 320px; border-radius: 50%; background: rgba(255,255,255,.06); }
+    .cta-band h2 { color: var(--white); font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; }
+    .cta-band p { color: rgba(255,255,255,.8); margin-top: 8px; }
+    .cta-band .actions { display: flex; gap: 12px; flex-wrap: wrap; position: relative; z-index: 1; }
+    .cta-band .btn-outline { background: transparent; color: var(--white); border-color: rgba(255,255,255,.6); }
+    .cta-band .btn-outline:hover { background: rgba(255,255,255,.1); }
+    @media (max-width: 520px) { .cta-band { padding: 32px 22px; } .cta-band .actions, .cta-band .btn { width: 100%; } }
+
+    /* ---------- Footer ---------- */
+    .footer { background: var(--navy-ink); color: rgba(255,255,255,.78); padding: 64px 0 0; margin-top: 96px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px; padding-bottom: 44px; }
+    .footer .brand-name { color: var(--white); }
+    .footer .brand-sub { color: rgba(255,255,255,.6); }
+    .footer h4 { color: var(--white); font-family: "Jakarta", sans-serif; font-size: 1rem; margin: 0 0 16px; }
+    .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: .95rem; }
+    .footer li { display: flex; gap: 10px; align-items: flex-start; }
+    .footer li .icon { width: 18px; height: 18px; margin-top: 3px; color: #8DB4EC; }
+    .footer a:hover { color: var(--white); text-decoration: underline; }
+    .footer .about { margin-top: 16px; font-size: .95rem; max-width: 30em; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding: 20px 0 28px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: .85rem; color: rgba(255,255,255,.55); }
+    .footer-bottom .credit { font-size: .78rem; color: rgba(255,255,255,.4); }
+    @media (max-width: 960px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } .footer { margin-top: 68px; padding-bottom: 76px; } }
+
+    /* ---------- WhatsApp flottante (mobile) ---------- */
+    .wa-float { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: var(--white); display: grid; place-items: center; box-shadow: 0 12px 28px -8px rgba(31,168,85,.7); transition: transform .2s; }
+    .wa-float:hover { transform: scale(1.06); }
+    .wa-float .icon { width: 28px; height: 28px; }
+
+    /* ---------- Animazioni ---------- */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .btn, .service, .wa-float { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Dental Service F.lli Marti – torna all'inizio">
+        <!-- Logo: cerchio di 7 pallini bianchi di dimensione crescente in senso orario -->
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="24" fill="#0A3D91"/>
+          <g fill="#FFFFFF">
+            <circle cx="24"   cy="8.5"  r="1.7"/>
+            <circle cx="34.96" cy="13.04" r="2.15"/>
+            <circle cx="39.5" cy="24"   r="2.6"/>
+            <circle cx="34.96" cy="34.96" r="3.05"/>
+            <circle cx="24"   cy="39.5" r="3.5"/>
+            <circle cx="13.04" cy="34.96" r="3.95"/>
+            <circle cx="8.5"  cy="24"   r="4.4"/>
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Dental Service F.lli Marti</span>
+          <span class="brand-sub">SERVIZI DENTALI</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <svg class="icon ico-open" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navigazione principale">
+        <a class="link" href="#servizi">Servizi</a>
+        <a class="link" href="#studio">Lo Studio</a>
+        <a class="link" href="#recensioni">Recensioni</a>
+        <a class="link" href="#contatti">Orari e Contatti</a>
+        <a class="btn btn-primary btn-sm" href="#prenota"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="m9 15 2 2 4-4" /></svg>Prenota una visita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="badge"><span class="stars" aria-hidden="true">★★★★★</span> 5,0 su Google • Alezio (LE)</span>
+          <h1><span class="accent">Dental Service F.lli Marti:</span> professionalità e cura per il tuo sorriso</h1>
+          <p class="lead">Studio dentistico ad Alezio specializzato in servizi dentali completi, con attenzione costante al comfort e alla salute di ogni paziente.</p>
+          <div class="hero-cta">
+            <a class="btn btn-wa" href="https://wa.me/393880641734" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>Scrivici su WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+393880641734"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Chiama 388 064 1734</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>Attenzione al comfort</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg>Adulti e bambini</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg>Via Solferino, 1 – Alezio</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="photo">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=75"
+                 alt="Studio dentistico moderno con poltrona odontoiatrica" width="1000" height="1100" fetchpriority="high">
+          </div>
+          <div class="float-card two">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></div>
+            <div><strong>5,0 su Google</strong><span>Pazienti soddisfatti</span></div>
+          </div>
+          <div class="float-card one">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg></div>
+            <div><strong>Lun – Ven</strong><span>09–12 · 17–20</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVIZI ================= -->
+    <section class="section" id="servizi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Servizi dentali</span>
+          <h2>Cure complete per tutta la famiglia</h2>
+          <p>Dalla prevenzione all'estetica del sorriso: un unico studio di riferimento ad Alezio per ogni esigenza della tua bocca.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 3H8" /><path d="M14.586 11.414 22 4" /><path d="M15 11a8 8 0 0 1-.429.4" /><path d="m2 22 7-7c1.857-1.857 3.714-1.99 5.571-3.6l-1.985-1.986A2 2 0 0 1 14 6a2 2 0 0 1 2-2 2 2 0 0 1 3.262-1.552l2.152 2.138" /><path d="M20 15v4" /><path d="M22 17h-4" /><path d="M4 5v4" /><path d="M6 7H2" /><path d="M9 2v2" /></svg></div>
+            <h3>Igiene Orale e Prevenzione</h3>
+            <p>Pulizia professionale, controlli periodici e consigli personalizzati per mantenere denti e gengive sani nel tempo.</p>
+          </article>
+          <article class="service reveal">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 18h8" /><path d="M3 22h18" /><path d="M14 22a7 7 0 1 0 0-14h-1" /><path d="M9 14h2" /><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" /><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /></svg></div>
+            <h3>Conservativa ed Endodonzia</h3>
+            <p>Cura delle carie e trattamenti canalari per salvare il dente naturale e ristabilirne forma e funzione.</p>
+          </article>
+          <article class="service reveal">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 9v10" /><path d="M14 13v2" /><path d="M16.5 10.5 5.706 21.294A2.4 2.4 0 0 1 4.002 22H2.5a.5.5 0 0 1-.5-.5v-1.502a2.4 2.4 0 0 1 .706-1.704L13.5 7.5" /><path d="M20.819 11.575a6 6 0 0 0 .969-5.162.6.6 0 0 0-.981-.219l-.455.454a1.2 1.2 0 0 1-1.704 0l-1.296-1.296a1.2 1.2 0 0 1 0-1.704l.454-.453a.595.595 0 0 0-.219-.98 6 6 0 0 0-5.162.967 2 2 0 0 0-.222 3.019l5.596 5.597a2 2 0 0 0 3.02-.222" /><path d="M6 13v8" /></svg></div>
+            <h3>Implantologia Dentale</h3>
+            <p>Sostituzione dei denti mancanti con impianti stabili, per tornare a masticare e sorridere con sicurezza.</p>
+          </article>
+          <article class="service reveal">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.267 2.08a10 10 0 1 0 8.653 8.653" /><path d="M15 10V9" /><path d="M16 5h6" /><path d="M16.472 15a6 6 0 0 1-8.943 0" /><path d="M19 2v6" /><path d="M9 10V9" /></svg></div>
+            <h3>Ortodonzia per Adulti e Bambini</h3>
+            <p>Correzione dell'allineamento dei denti e del morso, con soluzioni adatte a ogni età.</p>
+          </article>
+          <article class="service reveal">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg></div>
+            <h3>Protesi Fissa e Mobile</h3>
+            <p>Corone, ponti e protesi realizzate su misura per restituire funzionalità ed estetica naturale.</p>
+          </article>
+          <article class="service reveal">
+            <div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></div>
+            <h3>Estetica Dentale e Sbiancamento</h3>
+            <p>Trattamenti per un sorriso più luminoso e armonioso, nel rispetto della salute dello smalto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LO STUDIO ================= -->
+    <section class="section section-alt" id="studio">
+      <div class="container studio">
+        <div class="studio-photos reveal">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&q=75" alt="Ambulatorio dentistico luminoso e attrezzato" loading="lazy" width="800" height="1100"></div>
+          <div class="photo"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=75" alt="Dentista durante una visita di controllo" loading="lazy" width="600" height="600"></div>
+          <div class="photo"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=600&q=75" alt="Strumenti odontoiatrici sterilizzati" loading="lazy" width="600" height="600"></div>
+        </div>
+        <div class="text reveal">
+          <span class="eyebrow">Lo Studio</span>
+          <h2>Un ambiente accogliente, una cura attenta</h2>
+          <p>Dental Service F.lli Marti è lo studio dentistico di riferimento ad Alezio per chi cerca professionalità e un rapporto di fiducia con il proprio dentista.</p>
+          <p>Ogni paziente viene seguito con attenzione, spiegando con chiarezza ogni passaggio del trattamento, in un ambiente pensato per mettere a proprio agio anche chi vive la visita con un po' di ansia.</p>
+          <ul class="features">
+            <li><div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></svg></div><div><strong>Attenzione al paziente</strong><span>Ascolto, spiegazioni chiare e tempi dedicati.</span></div></li>
+            <li><div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></div><div><strong>Igiene e sicurezza</strong><span>Protocolli di sterilizzazione e ambienti curati.</span></div></li>
+            <li><div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></svg></div><div><strong>Competenza e professionalità</strong><span>Servizi dentali completi in un unico studio.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RECENSIONI ================= -->
+    <section class="section" id="recensioni">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Recensioni</span>
+          <h2>Cosa dicono i nostri pazienti</h2>
+          <div class="rating-summary">
+            <span class="score">5,0</span>
+            <span class="stars-row" aria-label="5 stelle su 5"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></span>
+            <small>su Google</small>
+          </div>
+        </div>
+
+        <div class="reviews">
+          <figure class="review reveal" style="margin:0">
+            <svg class="icon quote-ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /></svg>
+            <div class="stars-row" aria-label="5 stelle su 5"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></div>
+            <blockquote>“Esperienza eccellente sotto ogni aspetto. Lo studio si distingue per professionalità, competenza e attenzione al paziente.”</blockquote>
+            <figcaption class="author">
+              <div class="avatar" aria-hidden="true">SD</div>
+              <div><strong>Simone Durante</strong><span>Recensione Google</span></div>
+            </figcaption>
+          </figure>
+          <figure class="review reveal" style="margin:0">
+            <svg class="icon quote-ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /></svg>
+            <div class="stars-row" aria-label="5 stelle su 5"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg></div>
+            <blockquote>“Luogo accogliente e personale molto professionale.”</blockquote>
+            <figcaption class="author">
+              <div class="avatar" aria-hidden="true">NS</div>
+              <div><strong>Nadia Scarpa</strong><span>Recensione Google</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ORARI E CONTATTI ================= -->
+    <section class="section section-alt" id="contatti">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Orari e Contatti</span>
+          <h2>Vieni a trovarci ad Alezio</h2>
+          <p>Siamo in Via Solferino, 1. Chiamaci, scrivici su WhatsApp o compila il modulo: ti ricontattiamo per fissare l'appuntamento.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Dove siamo -->
+          <div class="card reveal">
+            <h3><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg>Dove siamo</h3>
+            <ul class="info-list">
+              <li><div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></div><div><small>Indirizzo</small><address>Via Solferino, 1 – 73011 Alezio (LE)</address></div></li>
+              <li><div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></div><div><small>Telefono</small><a href="tel:+393880641734">388 064 1734</a></div></li>
+              <li><div class="ico-wrap"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></div><div><small>WhatsApp</small><a href="https://wa.me/393880641734" target="_blank" rel="noopener">388 064 1734</a></div></li>
+            </ul>
+            <div class="map">
+              <iframe title="Mappa: Dental Service F.lli Marti, Via Solferino 1, Alezio"
+                      src="https://maps.google.com/maps?q=Via%20Solferino%201%2C%2073011%20Alezio%20LE&z=16&output=embed"
+                      loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <div class="map-actions">
+              <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Dental%20Service%20F.lli%20Marti%2C%20Via%20Solferino%201%2C%2073011%20Alezio%20LE" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /></svg>Apri su Google Maps</a>
+              <a class="btn btn-outline" href="tel:+393880641734"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>Chiama</a>
+            </div>
+          </div>
+
+          <!-- Orari + prenotazione -->
+          <div class="card reveal">
+            <h3><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg>Orari di apertura</h3>
+            <span class="status" id="openStatus" hidden></span>
+            <table class="hours">
+              <caption class="sr-only">Orari di apertura dello studio</caption>
+              <tbody>
+                <tr><th scope="row">Lunedì – Venerdì</th><td><span class="slot">09:00 – 12:00</span><span class="slot">17:00 – 20:00</span></td></tr>
+                <tr class="closed"><th scope="row">Sabato e Domenica</th><td>Chiuso</td></tr>
+              </tbody>
+            </table>
+
+            <div class="booking" id="prenota">
+              <h3><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="m9 15 2 2 4-4" /></svg>Prenotazione rapida</h3>
+              <form class="form" id="bookingForm" novalidate>
+                <div class="field">
+                  <label for="f-nome">Nome e Cognome</label>
+                  <input id="f-nome" name="nome" type="text" autocomplete="name" required placeholder="Es. Mario Rossi">
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-tel">Telefono</label>
+                    <input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Es. 333 123 4567">
+                  </div>
+                  <div class="field">
+                    <label for="f-servizio">Servizio richiesto</label>
+                    <select id="f-servizio" name="servizio" required>
+                      <option value="" disabled selected>Seleziona…</option>
+                      <option>Prima visita / Controllo</option>
+                      <option>Igiene Orale e Prevenzione</option>
+                      <option>Conservativa ed Endodonzia</option>
+                      <option>Implantologia Dentale</option>
+                      <option>Ortodonzia per Adulti e Bambini</option>
+                      <option>Protesi Fissa e Mobile</option>
+                      <option>Estetica Dentale e Sbiancamento</option>
+                      <option>Urgenza / Dolore</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="f-quando">Giorno/orario preferito</label>
+                  <input id="f-quando" name="quando" type="text" placeholder="Es. martedì pomeriggio dopo le 18">
+                </div>
+                <button type="submit" class="btn btn-wa"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg>Invia la richiesta su WhatsApp</button>
+                <p class="form-note"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>Si aprirà WhatsApp con il messaggio già compilato: nessun dato viene salvato su questo sito.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-band reveal" style="margin-top:56px">
+          <div>
+            <h2>Il tuo sorriso merita attenzione</h2>
+            <p>Prenota una visita: ti rispondiamo negli orari di apertura dello studio.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-wa" href="https://wa.me/393880641734" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+393880641734"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>388 064 1734</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand" aria-label="Dental Service F.lli Marti">
+            <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="24" fill="#0A3D91"/>
+              <g fill="#FFFFFF">
+                <circle cx="24" cy="8.5" r="1.7"/><circle cx="34.96" cy="13.04" r="2.15"/><circle cx="39.5" cy="24" r="2.6"/>
+                <circle cx="34.96" cy="34.96" r="3.05"/><circle cx="24" cy="39.5" r="3.5"/><circle cx="13.04" cy="34.96" r="3.95"/><circle cx="8.5" cy="24" r="4.4"/>
+              </g>
+            </svg>
+            <span class="brand-text"><span class="brand-name">Dental Service F.lli Marti</span><span class="brand-sub">SERVIZI DENTALI</span></span>
+          </a>
+          <p class="about">Studio dentistico ad Alezio (LE): professionalità e cura per il tuo sorriso.</p>
+        </div>
+        <div>
+          <h4>Contatti</h4>
+          <ul>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span>Via Solferino, 1<br>73011 Alezio (LE)</span></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><a href="tel:+393880641734">388 064 1734</a></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg><a href="https://wa.me/393880641734" target="_blank" rel="noopener">WhatsApp 388 064 1734</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Orari</h4>
+          <ul>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg><span>Lun – Ven<br>09:00–12:00 · 17:00–20:00</span></li>
+            <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg><span>Sabato e Domenica: chiuso</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Navigazione</h4>
+          <ul>
+            <li><a href="#servizi">Servizi</a></li>
+            <li><a href="#studio">Lo Studio</a></li>
+            <li><a href="#recensioni">Recensioni</a></li>
+            <li><a href="#contatti">Orari e Contatti</a></li>
+            <li><a href="#prenota">Prenota una visita</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Dental Service F.lli Marti – Alezio (LE)</span>
+      <span class="credit">Anteprima grafica realizzata da Garzia Siti Web</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/393880641734" target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></a>
+
+  <template id="tpl-x"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></template>
+  <script>
+    (function () {
+      var PHONE = "393880641734";
+
+      // Menu mobile
+      var toggle = document.getElementById("menuToggle");
+      var nav = document.getElementById("nav");
+      var iconOpen = toggle.innerHTML;
+      var iconClose = document.getElementById("tpl-x").innerHTML;
+      function setMenu(open) {
+        nav.classList.toggle("open", open);
+        toggle.setAttribute("aria-expanded", open);
+        toggle.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu");
+        toggle.innerHTML = open ? iconClose : iconOpen;
+      }
+      toggle.addEventListener("click", function () { setMenu(!nav.classList.contains("open")); });
+      nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+      // Ombra header allo scroll
+      var header = document.querySelector(".header");
+      function onScroll() { header.classList.toggle("scrolled", window.scrollY > 8); }
+      window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+      // Immagini: se un placeholder non carica, resta lo sfondo sfumato
+      document.querySelectorAll(".photo img").forEach(function (img) {
+        img.addEventListener("error", function () { img.style.display = "none"; });
+      });
+
+      // Animazioni all'ingresso
+      var els = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+        }, { rootMargin: "0px 0px -8% 0px" });
+        els.forEach(function (el) { io.observe(el); });
+      } else { els.forEach(function (el) { el.classList.add("in"); }); }
+
+      // Stato "Aperto ora / Chiuso ora" (ora italiana)
+      try {
+        var parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date());
+        var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+        var wd = get("weekday"), mins = parseInt(get("hour"), 10) % 24 * 60 + parseInt(get("minute"), 10);
+        var weekday = ["Mon", "Tue", "Wed", "Thu", "Fri"].indexOf(wd) !== -1;
+        var open = weekday && ((mins >= 540 && mins < 720) || (mins >= 1020 && mins < 1200));
+        var st = document.getElementById("openStatus");
+        st.textContent = open ? "Aperto ora" : "Chiuso ora";
+        st.className = "status " + (open ? "open" : "closed");
+        st.hidden = false;
+      } catch (e) {}
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Modulo -> WhatsApp
+      var form = document.getElementById("bookingForm");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        var d = new FormData(form);
+        var lines = [
+          "Buongiorno, vorrei prenotare una visita presso Dental Service F.lli Marti.",
+          "",
+          "• Nome e Cognome: " + d.get("nome").trim(),
+          "• Telefono: " + d.get("telefono").trim(),
+          "• Servizio richiesto: " + d.get("servizio")
+        ];
+        var q = (d.get("quando") || "").trim();
+        if (q) lines.push("• Giorno/orario preferito: " + q);
+        lines.push("", "Grazie!");
+        window.open("https://wa.me/" + PHONE + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+      });
+    })();
+  </script>
+</body>
+</html>
